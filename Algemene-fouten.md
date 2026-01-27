@@ -24,6 +24,22 @@ In de basis is het niet verschrikkelijk erg, maar er zijn toch best wat aandacht
 <img width="950" height="219" alt="image" src="https://github.com/user-attachments/assets/c9005f1e-4bb3-4b52-8ba8-b5794dda6c52" />
 Header is erg raar bij dit breakpoint
 
+## Nieuwsbrief
+Vertel mij waarom ik moet inschrijven op je nieuwsbrief, wat krijg ik ervoor wat ga ik te zien krijgen, hier kan je nog veel gewinst op halen. Door bijv een 5-10% korting te geven bij inschrijven, en/of gewoon duidelijk vertellen wat je ervoor krijgt. Wat ga ik zien als ik inschrijf als gebruiker. 
+
+## Downloads
+https://dramtable.nl/downloads/continentaal-whisky-downloads/
+<img width="1815" height="866" alt="image" src="https://github.com/user-attachments/assets/8e2080da-d785-4cff-b25d-4e5aab09fac5" />
+De downloadpagina functioneert momenteel niet zoals bedoeld. De pagina voert niet de verwachte acties uit en levert daardoor geen correcte werking op. Dit probleem dient onderzocht en opgelost te worden om de functionaliteit van de website te waarborgen.
+
+## Volg dingetje
+<img width="271" height="115" alt="image" src="https://github.com/user-attachments/assets/de36f71f-904e-4daa-823d-e125fec87b7b" />
+
+Het zwevende element linksonder in beeld, met daarin meerdere links, is voortdurend zichtbaar en volgt de gebruiker tijdens het navigeren over de website. Dit kan als storend en afleidend worden ervaren. Daarnaast functioneren sommige van de links binnen dit element niet (correct).
+
+Indien het doel is om dit element permanent zichtbaar te houden, is het belangrijk dat alle links correct werken en up-to-date zijn. Alternatief kan overwogen worden om de zichtbaarheid of interactie van dit element te beperken om de gebruikerservaring te verbeteren.
+
+
 
 
 
