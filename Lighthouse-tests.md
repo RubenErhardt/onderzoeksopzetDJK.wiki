@@ -18,7 +18,8 @@ SEO daarentegen is momenteel goed op orde en vormt geen direct aandachtspunt bin
 We kunnen wat gewin behalen bij Accessibility, voor de rest scoort deze website uitstekende cijfers
 
 <img width="449" height="504" alt="image" src="https://github.com/user-attachments/assets/ce2f4425-53d3-459c-8426-89fe2da14d33" />
-op telefoon valt nog wel iets te halen, maar het is niet zo bijzonder. 
+
+Op telefoon valt nog wel iets te halen, maar het is niet zo bijzonder. 
 
 
 
