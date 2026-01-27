@@ -14,3 +14,16 @@ Wanneer een gebruiker na het bevestigen dat hij of zij ouder is dan 18 jaar de w
 Daarnaast bestaat de kans dat gebruikers hierdoor meteen minder geneigd zijn om de website verder te gebruiken of zelfs afhaken. De popup geeft op dat moment geen duidelijke uitleg over waarom inschrijven voor de nieuwsbrief waardevol is voor de gebruiker, wat ontmoedigend kan werken.
 
 Een betere aanpak is om deze popup pas te tonen nadat de gebruiker al enige interactie met de website heeft gehad, bijvoorbeeld door te scrollen. In combinatie met een heldere uitleg over de toegevoegde waarde van de nieuwsbrief kan dit de gebruikerservaring en betrokkenheid aanzienlijk verbeteren.
+
+## Responsiveness 
+In de basis is het niet verschrikkelijk erg, maar er zijn toch best wat aandachtspuntjes, zie afbeeldingen, hij is niet goed responsive. Dit heb je vaak met website builders, je hebt bepaalde formaten, ik zou dat anders doen bijvoorbeeld.
+<img width="638" height="843" alt="image" src="https://github.com/user-attachments/assets/cba1d1f9-ba22-4386-8586-d481c5fc4746" />
+<img width="642" height="835" alt="image" src="https://github.com/user-attachments/assets/ca519af3-9f42-41e2-9370-64ad4722192a" />
+
+## Header bij bepaald breakpoint
+<img width="950" height="219" alt="image" src="https://github.com/user-attachments/assets/c9005f1e-4bb3-4b52-8ba8-b5794dda6c52" />
+Header is erg raar bij dit breakpoint
+
+
+
+
