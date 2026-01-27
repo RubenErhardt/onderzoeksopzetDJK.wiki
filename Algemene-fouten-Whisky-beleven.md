@@ -1,4 +1,4 @@
-## CTA specials
+## Consistentie in cta of formulieren
 https://www.whiskybeleven.nl/specials/whisky-en-food-beleven 
 
 Wat moet ik nu doen als ik dit wil kopen? Waar is de call to action button. 
