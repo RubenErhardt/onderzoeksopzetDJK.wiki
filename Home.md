@@ -1,0 +1,2 @@
+## Introductie
+In deze onderzoeksopzet worden de websites [dramtable.com](dramtable.com) en [whiskybeleven.nl](whiskybeleven.nl) geanalyseerd met als doel het identificeren van verbeterpunten binnen de frontend. De focus ligt op het signaleren van fouten en optimalisatiemogelijkheden op het gebied van gebruiksvriendelijkheid, toegankelijkheid, performance en visuele consistentie. Op basis van deze analyse wordt inzicht verkregen in waar de huidige websites tekortschieten en waar concrete verbeteringen kunnen worden doorgevoerd om de gebruikerservaring te versterken.
