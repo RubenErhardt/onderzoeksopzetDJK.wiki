@@ -44,6 +44,10 @@ Indien het doel is om dit element permanent zichtbaar te houden, is het belangri
 
 Het filtersysteem voor de tickets vind ik momenteel erg onduidelijk en vaag. Daarnaast ontbreekt er een duidelijk onderscheid tussen de verschillende evenementen, waardoor de pagina onoverzichtelijk aanvoelt. Om de gebruikservaring te verbeteren, is het aan te raden om het filterproces te verduidelijken en de evenementen visueel of structureel beter van elkaar te scheiden.
 
+## Contact pagina
+<img width="1911" height="925" alt="image" src="https://github.com/user-attachments/assets/ef945cf2-9abd-4835-8a84-a7bb3fb39911" />
+
+De contactpagina moet volledig gericht zijn op contact opnemen. Gebruikers bezoeken deze pagina specifiek hiervoor, dus extra elementen zoals hotspots, recente berichten of andere niet-essentiële informatie zijn storend en zouden verwijderd moeten worden. Het contactformulier zelf kan bovendien duidelijker worden omlijnd, zodat het direct zichtbaar en gebruiksvriendelijk is voor bezoekers.
 
 
 
