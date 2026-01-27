@@ -9,5 +9,18 @@ Zorg voor consistentie dat ontbreekt wel
 
 Voor de rest is dit een (simpele) maar goede website, vergeleken met drammers.nl is dit geen drama haha. 
 
+Jij zegt in je email dit 
+hi Ruben,
+
+lees onder:
+
+om je een indruk te geven van 'het werk' dat er nu komt kijken bij e-mailcorrespondentie bij WB met een prospect als men NIET gebruik maakt van het invulformulier (dat bij de meeste tastings staat).
+
+voorbeeld invulformulier alhier:  [All Our Islands / Whisk(e)y proeverijen / Proeverijen | Whiskybeleven](https://www.whiskybeleven.nl/proeverijen/whisk-e-y-proeverijen/all-our-islands)
+
+grtn djk
+
+zorg dus voor die consistentie dat het overal goed staat, dat het niet extra werk is.
+
 
 
