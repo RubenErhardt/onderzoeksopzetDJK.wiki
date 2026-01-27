@@ -39,6 +39,11 @@ Het zwevende element linksonder in beeld, met daarin meerdere links, is voortdur
 
 Indien het doel is om dit element permanent zichtbaar te houden, is het belangrijk dat alle links correct werken en up-to-date zijn. Alternatief kan overwogen worden om de zichtbaarheid of interactie van dit element te beperken om de gebruikerservaring te verbeteren.
 
+## Filteren 
+<img width="1834" height="803" alt="image" src="https://github.com/user-attachments/assets/5ef1fdd6-8731-471a-a34b-af159212ff93" />
+
+Het filtersysteem voor de tickets vind ik momenteel erg onduidelijk en vaag. Daarnaast ontbreekt er een duidelijk onderscheid tussen de verschillende evenementen, waardoor de pagina onoverzichtelijk aanvoelt. Om de gebruikservaring te verbeteren, is het aan te raden om het filterproces te verduidelijken en de evenementen visueel of structureel beter van elkaar te scheiden.
+
 
 
 
