@@ -49,6 +49,24 @@ Het filtersysteem voor de tickets vind ik momenteel erg onduidelijk en vaag. Daa
 
 De contactpagina moet volledig gericht zijn op contact opnemen. Gebruikers bezoeken deze pagina specifiek hiervoor, dus extra elementen zoals hotspots, recente berichten of andere niet-essentiële informatie zijn storend en zouden verwijderd moeten worden. Het contactformulier zelf kan bovendien duidelijker worden omlijnd, zodat het direct zichtbaar en gebruiksvriendelijk is voor bezoekers.
 
+## Festival pagina
+https://dramtable.nl/events/categorie/festival/ 
+Hier snap ik echt niks van, hier haken mensen op af. (zelfde met masterclasses) 
+https://dramtable.nl/events/categorie/masterclasses/ 
+zelfde als ontour pagina? dit soort paginas moeten gewoon weg als ze niet gebruikt worden, of correct ingesteld worden. 
 
+## Tasting informatie
+<img width="796" height="775" alt="image" src="https://github.com/user-attachments/assets/5907841b-b4bc-4e9c-be09-2d8764c7a85d" />
+
+als ik hier op klik dan refreshed de pagina gewoon, wat gebeurd hier?
+
+## Workshop bonbons maken
+
+<img width="1910" height="794" alt="image" src="https://github.com/user-attachments/assets/9006cd61-3d28-43c4-8568-27304223a540" />
+ 
+Waarom ziet dit er ineens zo uit? 
+
+## Over ons header
+Waarom bij onze drammers gaat ineens de extra informatie achter tonen. 
 
 
