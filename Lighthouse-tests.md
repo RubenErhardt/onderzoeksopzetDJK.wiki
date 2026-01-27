@@ -13,4 +13,13 @@ SEO daarentegen is momenteel goed op orde en vormt geen direct aandachtspunt bin
 
 ## Whiskybeleven.nl 
 
+<img width="484" height="258" alt="image" src="https://github.com/user-attachments/assets/d759bef5-117b-475d-a3d8-36583e0cc3f0" />
+
+We kunnen wat gewin behalen bij Accessibility, voor de rest scoort deze website uitstekende cijfers
+
+<img width="449" height="504" alt="image" src="https://github.com/user-attachments/assets/ce2f4425-53d3-459c-8426-89fe2da14d33" />
+op telefoon valt nog wel iets te halen, maar het is niet zo bijzonder. 
+
+
+
 
