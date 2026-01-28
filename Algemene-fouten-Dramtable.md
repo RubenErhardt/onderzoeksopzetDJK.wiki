@@ -58,7 +58,7 @@ zelfde als ontour pagina? dit soort paginas moeten gewoon weg als ze niet gebrui
 ## Tasting informatie
 <img width="796" height="775" alt="image" src="https://github.com/user-attachments/assets/5907841b-b4bc-4e9c-be09-2d8764c7a85d" />
 
-als ik hier op klik dan refreshed de pagina gewoon, wat gebeurd hier?
+als ik hier op klik dan refreshed de pagina gewoon, wat gebeurd hier? rode i tje klikken
 
 ## Workshop bonbons maken
 
