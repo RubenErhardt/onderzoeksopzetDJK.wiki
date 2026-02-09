@@ -1,26 +1,33 @@
-## Consistentie in cta of formulieren
-https://www.whiskybeleven.nl/specials/whisky-en-food-beleven 
+## Consistentie in call-to-actions en formulieren
+https://www.whiskybeleven.nl/specials/whisky-en-food-beleven
 
-Wat moet ik nu doen als ik dit wil kopen? Waar is de call to action button. 
-Bij sommige specials heb je wel wat en andere niet. Zorg voor consistentie voor de gebruiker.
+Op deze pagina is niet duidelijk wat de vervolgstap is wanneer een gebruiker deze special wil afnemen. Er ontbreekt een duidelijke call-to-action (CTA), zoals een knop om direct te boeken of contact op te nemen.  
 
-https://www.whiskybeleven.nl/proeverijen/proeverijen-groepen Hier zie ik weer geen CTA
-Zorg voor consistentie dat ontbreekt wel
+Bij sommige specials is wel een duidelijke CTA aanwezig, terwijl deze bij andere ontbreekt. Dit zorgt voor inconsistentie in de gebruikerservaring en kan leiden tot verwarring of afhaken van bezoekers.
 
-Voor de rest is dit een (simpele) maar goede website, vergeleken met drammers.nl is dit geen drama haha. 
+https://www.whiskybeleven.nl/proeverijen/proeverijen-groepen  
 
-Jij zegt in je email dit 
-hi Ruben,
+Ook op deze pagina ontbreekt een duidelijke CTA. Hierdoor is het voor gebruikers onduidelijk welke actie zij kunnen ondernemen.
 
-lees onder:
+**Aanbeveling:**  
+Zorg voor consistente call-to-actions en formulieren op alle specials- en proeverijpagina’s. Op deze manier weten gebruikers altijd wat de volgende stap is (bijvoorbeeld: boeken, offerte aanvragen of contact opnemen). Dit voorkomt verwarring én vermindert onnodige handmatige e-mailafhandeling.
 
-om je een indruk te geven van 'het werk' dat er nu komt kijken bij e-mailcorrespondentie bij WB met een prospect als men NIET gebruik maakt van het invulformulier (dat bij de meeste tastings staat).
+---
 
-voorbeeld invulformulier alhier:  [All Our Islands / Whisk(e)y proeverijen / Proeverijen | Whiskybeleven](https://www.whiskybeleven.nl/proeverijen/whisk-e-y-proeverijen/all-our-islands)
+## E-mailcorrespondentie en extra handmatig werk
+Voor de rest is dit een eenvoudige maar goed opgebouwde website. In vergelijking met drammers.nl is de gebruikerservaring hier aanzienlijk beter.
 
-grtn djk
+Zoals aangegeven in de e-mail:
 
-zorg dus voor die consistentie dat het overal goed staat, dat het niet extra werk is.
+> hi Ruben,  
+>  
+> lees onder:  
+>  
+> om je een indruk te geven van 'het werk' dat er nu komt kijken bij e-mailcorrespondentie bij WB met een prospect als men NIET gebruik maakt van het invulformulier (dat bij de meeste tastings staat).  
+>  
+> voorbeeld invulformulier alhier:  [All Our Islands / Whisk(e)y proeverijen / Proeverijen | Whiskybeleven](https://www.whiskybeleven.nl/proeverijen/whisk-e-y-proeverijen/all-our-islands)  
+>  
+> grtn djk  
 
-
-
+**Conclusie / aanbeveling:**  
+Zorg ervoor dat op alle relevante pagina’s een duidelijk en consistent invulformulier of call-to-action aanwezig is. Hierdoor worden gebruikers gestimuleerd om het formulier te gebruiken in plaats van losse e-mails te sturen, wat de workflow vereenvoudigt en extra handmatig werk voorkomt.
