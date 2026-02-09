@@ -131,7 +131,9 @@ Breng deze pagina in lijn met de rest van de website qua styling, structuur en o
 ---
 
 ## Over ons – header “Onze drammers”
-Bij de sectie “Onze drammers” wordt extra informatie pas zichtbaar na een interactie. Dit is niet direct duidelijk voor de gebruiker en kan verwarrend werken.
+
+Bij de sectie “Onze drammers” wordt extra informatie pas zichtbaar na een interactie met het pijltje. Hoewel het pijltje aangeeft dat er meer informatie beschikbaar is, verschijnt de extra content links van het element in plaats van rechts, zoals gebruikers mogelijk verwachten. Dit kan verwarrend zijn en de leesbaarheid verminderen.
 
 **Aanbeveling:**  
-Maak duidelijk dat er extra informatie beschikbaar is (bijvoorbeeld met een zichtbaar icoon of hint), of toon de belangrijkste informatie standaard zonder dat extra interactie nodig is.
+Zorg dat de extra informatie op een logische en consistente plek verschijnt (bij voorkeur rechts of direct naast het geselecteerde element) zodat de interactie intuïtief is en de gebruikerservaring wordt verbeterd. Alternatief kan overwogen worden om de belangrijkste informatie standaard zichtbaar te tonen en aanvullende content op een duidelijke manier te laten uitklappen.
+
